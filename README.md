@@ -32,7 +32,7 @@ Send Bitcoin and USDT gifts from Windows, macOS or Linux, and let the recipient 
 
 bitFlowers Wallet is a desktop app for Windows, macOS and Linux that sends Bitcoin and USDT gifts. The sender picks a coin, types an amount, adds a personal message and confirms. The wallet creates a gift link in one step, and the sender shares that link through any chat or email. The recipient opens the link in a browser, creates a wallet, writes down the recovery words and claims the gift. The recipient needs no prior crypto experience, no exchange account and no address to type. After the claim, the gift sits in a self-custody wallet that the recipient controls, and the recipient sends the balance to any wallet address. The same wallet includes a built-in swap between BTC and USDT, so the holder moves between the two coins without a second app. PETAL, the project token, is part of the same ecosystem. The source code, the releases and the checksums live in the bitflowers-project account, and the release page is the only official download source.
 
-## Main features and the guide for each
+## Main features and the guide for each.
 
 - **Gift links instead of addresses.** Send a gift to a friend who has never used crypto, with the steps in [how to gift Bitcoin to someone without a wallet](https://github.com/bitflowers-project/bitflowers-gift-guides/blob/HEAD/bitflowers-gift-without-wallet.md).
 - **Built-in BTC and USDT swap.** Move between Bitcoin and USDT inside the wallet and read the rate before you confirm, as shown in [how to swap BTC and USDT in bitFlowers](https://github.com/bitflowers-project/bitflowers-swap-guides/blob/HEAD/bitflowers-swap-btc-usdt.md).
